@@ -1,0 +1,297 @@
+{
+  "layout": [
+    {
+      "type": "section",
+      "name": "Contact Section",
+      "id": "section_1",
+      "preDefiend": true,
+      "children": [
+        {
+          "type": "subSection",
+          "name": "Row 1",
+          "id": "row_1",
+          "children": [
+            {
+              "type": "row",
+              "id": "row_1_inner",
+              "name": "Row 1 Columns",
+              "preDefiend": false,
+              "children": [
+                {
+                  "type": "column",
+                  "id": "col_1",
+                  "name": "Column 1",
+                  "preDefiend": false,
+                  "children": [
+                    {
+                      "type": "field",
+                      "preDefiend": false,
+                      "field_type": "text",
+                      "speacialChar": false,
+                      "alphaNumeric": false,
+                      "field_lable": "Title",
+                      "isLocked": false,
+                      "value": "Mrs.",
+                      "toolTip": false,
+                      "tipText": "",
+                      "unique": false,
+                      "decimalPlaces": null,
+                      "maxDigits": null,
+                      "pickliststep": [],
+                      "roundingOption": null,
+                      "characterLimit": 10,
+                      "defaultEnable": false,
+                      "required": true,
+                      "id": "field_title"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_2",
+                  "name": "Column 2",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "First Name",
+                      "value": "Sannya",
+                      "id": "field_firstName",
+                      "required": true
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_3",
+                  "name": "Column 3",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "Last Name",
+                      "value": "Singh",
+                      "id": "field_lastName",
+                      "required": true
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_4",
+                  "name": "Column 4",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "Gender",
+                      "value": "Female",
+                      "id": "field_gender",
+                      "required": true
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_5",
+                  "name": "Column 5",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "Country",
+                      "value": "India",
+                      "id": "field_country"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_6",
+                  "name": "Column 6",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "date",
+                      "field_lable": "Date",
+                      "value": "1992-02-11",
+                      "id": "field_date"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_7",
+                  "name": "Column 7",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "Building/Street Name",
+                      "value": "Sector 45",
+                      "id": "field_building"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_8",
+                  "name": "Column 8",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "Area Name",
+                      "value": "Street Number 57",
+                      "id": "field_area"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_9",
+                  "name": "Column 9",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "State",
+                      "value": "Haryana",
+                      "id": "field_state"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_10",
+                  "name": "Column 10",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "City",
+                      "value": "Panchkula",
+                      "id": "field_city"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_11",
+                  "name": "Column 11",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "Pincode",
+                      "value": "132103",
+                      "id": "field_pincode"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_12",
+                  "name": "Column 12",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "email",
+                      "field_lable": "Office Email",
+                      "value": "a1@test.in",
+                      "id": "field_officeEmail"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_13",
+                  "name": "Column 13",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "Mobile Number",
+                      "value": "8963024787",
+                      "id": "field_mobileNumber"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_14",
+                  "name": "Column 14",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "Department",
+                      "value": "IT",
+                      "id": "field_department"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_15",
+                  "name": "Column 15",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "Designation",
+                      "value": "Marketing Head",
+                      "id": "field_designation"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_16",
+                  "name": "Column 16",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "Office Phone Number",
+                      "value": "7206666844",
+                      "id": "field_officePhoneNumber"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_17",
+                  "name": "Column 17",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "email",
+                      "field_lable": "Email",
+                      "value": "test22@test.com",
+                      "id": "field_email"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "id": "col_18",
+                  "name": "Column 18",
+                  "children": [
+                    {
+                      "type": "field",
+                      "field_type": "text",
+                      "field_lable": "Organization",
+                      "value": "EV003",
+                      "id": "field_organization"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
