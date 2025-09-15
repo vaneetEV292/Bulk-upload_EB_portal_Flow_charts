@@ -116,7 +116,7 @@ export const uploadExcelSkipContacts = async (req: MyUserRequest, res: express.R
                         errorData.push({ errorMessage: `Invalid data provided for the keys: ${isValid}. Please provide valid values.`, ...newData });
                         continue;
                     }
-
+    
                     // Check if primary employee exists
                     const empId = newData["Primary Employee"]?.slice(5)
                     const employee = await Employee.findOne({ employeeId: parseInt(empId) })
